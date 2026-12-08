@@ -7,6 +7,7 @@
 - Copying an elite's plan
 - Compromised running: "Wall balls aren't your problem"
 - Race-day plan: "Most people lose Hyrox in the first 2km"
+- Strength: "Stop lifting by feel" / 5RM (posted 13 Dec)
 - 60-second squat challenge
 
 ## Unused feature angles to cover next
