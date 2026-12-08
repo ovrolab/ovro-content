@@ -12,7 +12,7 @@ A scheduled task runs this every Sunday. Follow these steps exactly.
 
 ## 1. Work out the dates
 1. `list_posts` with status `scheduled` for the channel. Let LAST = the latest `dueAt` date (local), or today if none.
-2. WEEK_START = LAST + 1 day. Schedule 7 posts, one per day, WEEK_START … WEEK_START+6, at 19:00 +08:00.
+2. WEEK_START = the later of (LAST + 1 day) and (tomorrow). Never schedule for today, so the owner always has time to review. Schedule 7 posts, one per day, WEEK_START … WEEK_START+6, at 19:00 +08:00.
 3. If scheduled count + 7 > 10, schedule only as many as fit and say so in the summary.
 
 ## 2. Write the content → `weeks/<WEEK_START>/content.json`
