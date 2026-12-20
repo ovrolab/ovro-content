@@ -19,5 +19,17 @@
 - Marathon + Hyrox sequencing: "Training for a marathon and Hyrox?"
 - Push press for wall balls / rep counter: "Tired shoulders? Your legs aren't driving."
 
+## Week starting 2026-12-23
+- Lactate-threshold retest: "Your zones have an expiry date."
+- Sled push technique / race-day sled strategy: "The sled push isn't a strength test."
+- Engagement poll (Christmas): "One Hyrox station gone forever. Pick one."
+- Missed sessions over the holidays / weekly adapt: "Missed sessions over Christmas? Don't catch up."
+- Feature, periodisation Base/Build/Peak/Taper: "Every week of your plan has a job."
+- Burpee broad jump pacing: "Burpee broad jumps: stop jumping so far."
+- Grip strength / 5RM loads: "Your grip quits before your legs do."
+
 ## Unused feature angles to cover next
-- (all covered as of 2026-12-16; next run: pick fresh angles from brand/features.md, e.g. lactate-threshold test, 60s squat challenge retest, race-day pacing for singles)
+- 60s squat challenge retest (score cards, leaderboard)
+- Race-day pacing for singles (avoid repeating the "first 2km" angle from 2026-12-09)
+- On-device rep counter for squats
+- Nutrition photo diary beyond fuelling (e.g. race-week eating, no weight-loss angle)
