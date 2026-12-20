@@ -1,0 +1,609 @@
+{
+ "week_start": "2026-12-23",
+ "posts": [
+  {
+   "day": 1,
+   "date": "2026-12-23",
+   "topic": "Lactate threshold retest",
+   "slides": [
+    [
+     "hook",
+     "YOUR ZONES HAVE AN EXPIRY DATE.",
+     "Fitter you, old numbers. Here's when to retest."
+    ],
+    [
+     "c",
+     "ZONES COME FROM A TEST",
+     "Your training zones are anchored to your lactate threshold. When the threshold moves, every easy run and interval target should move with it."
+    ],
+    [
+     "c",
+     "FITNESS MOVES. ZONES DON'T",
+     "After a solid block, many athletes still train off numbers from months ago. Easy days get too easy and hard days miss the mark."
+    ],
+    [
+     "c",
+     "SIGNS YOU'RE DUE",
+     "Your easy pace at the same heart rate has dropped. Intervals feel easier than they should. Or your last test was a full block ago."
+    ],
+    [
+     "c",
+     "WHEN TO RETEST",
+     "At the end of a training block, or after a long break. Not every week. Thresholds shift over weeks, not days."
+    ],
+    [
+     "c",
+     "TEST LIKE YOU MEAN IT",
+     "Rested legs, same course or treadmill, same time of day, same warm-up. Change the conditions and the result can't be compared."
+    ],
+    [
+     "c",
+     "THEN USE THE RESULT",
+     "New threshold, new zones for every run. Retesting and then training off the old numbers wastes the test."
+    ],
+    [
+     "cta",
+     "ZONES THAT KEEP UP",
+     "OVRO builds your plan from your lactate-threshold test and sets your training zones on your Garmin automatically."
+    ]
+   ],
+   "visual": {
+    "type": "lines",
+    "label": "EASY PACE AT SAME HR · EXAMPLE",
+    "invert": true,
+    "xlabels": [
+     "WK1",
+     "WK2",
+     "WK3",
+     "WK4",
+     "WK5",
+     "WK6",
+     "WK7",
+     "WK8"
+    ],
+    "series": [
+     {
+      "name": "PACE (FASTER ↑)",
+      "values": [
+       400,
+       398,
+       393,
+       390,
+       386,
+       384,
+       380,
+       377
+      ],
+      "color": "mint"
+     }
+    ],
+    "alt": "Example: easy pace at the same heart rate gets faster over eight weeks, so old zones go stale"
+   },
+   "caption": "Your zones are only as good as your last test.\n\nRetest on fresh legs. A test done the day after a hard session tells you about your fatigue, not your fitness.\n\nWhen did you last test your threshold? Be honest.\n\nWant a plan built on your own numbers? Comment PLAN and I'll DM you the link.",
+   "hashtags": [
+    "#hyrox",
+    "#hyroxsingapore",
+    "#hyroxtraining",
+    "#hybridathlete",
+    "#lactatethreshold"
+   ]
+  },
+  {
+   "day": 2,
+   "date": "2026-12-24",
+   "topic": "Sled push technique",
+   "slides": [
+    [
+     "hook",
+     "THE SLED PUSH ISN'T A STRENGTH TEST.",
+     "Technique moves it further than raw strength."
+    ],
+    [
+     "c",
+     "LOW AND LONG",
+     "Hips low, body angled forward, arms long and locked. The force from your legs should go into the sled, not get lost in bent elbows."
+    ],
+    [
+     "c",
+     "SHORT, FAST STEPS",
+     "Drive through the balls of your feet with short, quick steps. Long strides look powerful but stall the sled."
+    ],
+    [
+     "c",
+     "DON'T STOP",
+     "Getting a stopped sled moving again costs far more than keeping a slow one moving. Slow and steady beats sprint and stall."
+    ],
+    [
+     "c",
+     "BREATHE ON PURPOSE",
+     "Many athletes hold their breath under load and gas out halfway. Find a rhythm: short breaths in time with your steps."
+    ],
+    [
+     "c",
+     "TRAIN IT TIRED",
+     "On race day you reach the sled with 1km already in your legs. Practise pushes straight after a run, not only when fresh."
+    ],
+    [
+     "c",
+     "OWN THE TURNS",
+     "Every length ends with a reset. Get round fast, set your feet and go. Slow turns add up across every length."
+    ],
+    [
+     "cta",
+     "A PLAN FOR THE SLEDS",
+     "OVRO race-day game plans cover pacing and sled strategy, so you know how you'll attack the sleds before you start."
+    ]
+   ],
+   "visual": {
+    "type": "list",
+    "label": "SLED PUSH CHECKLIST",
+    "highlight": 2,
+    "rows": [
+     [
+      "1",
+      "HIPS LOW, ARMS LONG"
+     ],
+     [
+      "2",
+      "SHORT, FAST STEPS"
+     ],
+     [
+      "3",
+      "NEVER LET IT STOP"
+     ],
+     [
+      "4",
+      "BREATHE IN RHYTHM"
+     ]
+    ],
+    "alt": "Sled push checklist: hips low and arms long, short fast steps, never let it stop, breathe in rhythm"
+   },
+   "caption": "Push smarter, not harder.\n\nIf the sled does stop, don't yank at it. Drop lower, reset your feet and rebuild momentum with small steps.\n\nWhat goes first on your sled push: legs, lungs or footing?\n\nWant a plan built on your own numbers? Comment PLAN and I'll DM you the link.",
+   "hashtags": [
+    "#hyrox",
+    "#hyroxsingapore",
+    "#hyroxtraining",
+    "#hybridathlete",
+    "#sledpush"
+   ]
+  },
+  {
+   "day": 3,
+   "date": "2026-12-25",
+   "topic": "Engagement: delete one station (Christmas)",
+   "slides": [
+    [
+     "hook",
+     "ONE HYROX STATION GONE FOREVER. PICK ONE.",
+     "Merry Christmas. Cast your vote in the comments."
+    ],
+    [
+     "c",
+     "SKIERG",
+     "Sneaky hard. Pull with just your arms and your shoulders fade fast. Drive it with your hips and legs instead."
+    ],
+    [
+     "c",
+     "SLED PUSH",
+     "The one everyone talks about. Low hips, long arms, short steps. Keep it moving and you're halfway there."
+    ],
+    [
+     "c",
+     "SLED PULL",
+     "Lean back, pull hand over hand and keep the rope tidy behind you. Grip and back on fire."
+    ],
+    [
+     "c",
+     "BURPEE BROAD JUMPS",
+     "Down and up, again and again, for 80 metres. A steady rhythm beats big jumps every time."
+    ],
+    [
+     "c",
+     "SANDBAG LUNGES",
+     "Straight after the farmers carry, with tired legs. Steady steps and a tall chest keep you moving."
+    ],
+    [
+     "c",
+     "WALL BALLS",
+     "The last station. Legs drive, arms guide. Break your sets early and on purpose, not when you fail."
+    ],
+    [
+     "cta",
+     "TRAIN THE ONE YOU HATE",
+     "The station you'd delete is usually the one to train. OVRO builds your plan around your goals and race date."
+    ]
+   ],
+   "visual": {
+    "type": "blocks",
+    "label": "WHICH ONE GOES? VOTE BELOW",
+    "items": [
+     {
+      "text": "A",
+      "style": "fill",
+      "sub": "SKI"
+     },
+     {
+      "text": "B",
+      "style": "outline",
+      "sub": "PUSH"
+     },
+     {
+      "text": "C",
+      "style": "fill",
+      "sub": "PULL"
+     },
+     {
+      "text": "D",
+      "style": "outline",
+      "sub": "BBJ"
+     },
+     {
+      "text": "E",
+      "style": "fill",
+      "sub": "LUNGE"
+     },
+     {
+      "text": "F",
+      "style": "outline",
+      "sub": "WALL B."
+     }
+    ],
+    "alt": "Vote: which Hyrox station would you delete? Ski, sled push, sled pull, burpee broad jumps, lunges or wall balls"
+   },
+   "caption": "If you could delete one Hyrox station forever, which goes?\n\nThe rower and farmers carry didn't make the shortlist. If one of those is your pick, say so.\n\nComment your letter and why. Which station do you secretly enjoy?\n\nWant a plan built on your own numbers? Comment PLAN and I'll DM you the link.",
+   "hashtags": [
+    "#hyrox",
+    "#hyroxsingapore",
+    "#hyroxtraining",
+    "#hybridathlete",
+    "#hyroxstations"
+   ]
+  },
+  {
+   "day": 4,
+   "date": "2026-12-26",
+   "topic": "Missed sessions over the holidays",
+   "slides": [
+    [
+     "hook",
+     "MISSED SESSIONS OVER CHRISTMAS? DON'T CATCH UP.",
+     "Cramming them in costs more than the week you missed."
+    ],
+    [
+     "c",
+     "THE URGE TO CRAM",
+     "Miss a few days and the instinct is to stack them into next week. That turns one easy week into a tired, injury-prone one."
+    ],
+    [
+     "c",
+     "FITNESS DOESN'T VANISH",
+     "A few days, even a week, off won't erase months of training. You may feel rusty for a session or two. That's normal."
+    ],
+    [
+     "c",
+     "SKIP, DON'T SHIFT",
+     "Missed sessions are gone. Pick the plan up from today's date, not from where you left off."
+    ],
+    [
+     "c",
+     "EASE BACK IN",
+     "Keep your first session back easy and a bit shorter. Let your legs and lungs remember the work before you push."
+    ],
+    [
+     "c",
+     "PROTECT KEY SESSIONS",
+     "Short on time? Keep one quality run and one strength session. Drop the extras, not the sessions that matter most."
+    ],
+    [
+     "c",
+     "ENJOY THE BREAK",
+     "Rest, see family, sleep in. A relaxed week often leaves you fresher for the block ahead."
+    ],
+    [
+     "cta",
+     "A PLAN THAT ADJUSTS",
+     "Log the sessions you did and a quick weekly check-in. OVRO adjusts next week to how you're actually recovering."
+    ]
+   ],
+   "visual": {
+    "type": "list",
+    "label": "AFTER A MISSED WEEK",
+    "highlight": 1,
+    "rows": [
+     [
+      "1",
+      "DOUBLE UP NEXT WEEK",
+      "NO"
+     ],
+     [
+      "2",
+      "PICK UP FROM TODAY",
+      "YES"
+     ],
+     [
+      "3",
+      "FIRST SESSION EASY",
+      "YES"
+     ],
+     [
+      "4",
+      "KEEP THE KEY SESSIONS",
+      "YES"
+     ]
+    ],
+    "alt": "After a missed week: don't double up; pick up from today, keep the first session easy, keep the key sessions"
+   },
+   "caption": "Missed sessions are gone. Let them go.\n\nBusy with family or travel? A brisk walk or an easy 20 minutes keeps you moving without turning the holidays into a training camp.\n\nHow many sessions do you realistically fit in over Christmas week?\n\nWant a plan built on your own numbers? Comment PLAN and I'll DM you the link.",
+   "hashtags": [
+    "#hyrox",
+    "#hyroxsingapore",
+    "#hyroxtraining",
+    "#hybridathlete",
+    "#holidaytraining"
+   ]
+  },
+  {
+   "day": 5,
+   "date": "2026-12-27",
+   "topic": "Feature: periodised plan (Base/Build/Peak/Taper)",
+   "slides": [
+    [
+     "hook",
+     "EVERY WEEK OF YOUR PLAN HAS A JOB.",
+     "Base. Build. Peak. Taper. Here's what each is for."
+    ],
+    [
+     "c",
+     "RANDOM ISN'T A PLAN",
+     "Hard workouts in no particular order make you tired, not ready. Periodisation puts the right work in the right weeks."
+    ],
+    [
+     "c",
+     "BASE",
+     "Build the engine. Plenty of easy running, station technique and foundation strength. Not exciting. Very important."
+    ],
+    [
+     "c",
+     "BUILD",
+     "Turn the engine into race fitness. More threshold work, compromised running and heavier station sessions."
+    ],
+    [
+     "c",
+     "PEAK",
+     "Race-specific work at race intensity. Sharper sessions that look more and more like race day."
+    ],
+    [
+     "c",
+     "TAPER",
+     "Volume comes down, intensity stays. You arrive at the start line fresh, not flat."
+    ],
+    [
+     "c",
+     "IT STARTS FROM RACE DAY",
+     "Your race date sets how long each phase runs. Count back from the start line, not forward from today."
+    ],
+    [
+     "cta",
+     "YOUR PHASES, MAPPED",
+     "OVRO builds a periodised plan, Base to Build to Peak to Taper, from your race date, goals and threshold test."
+    ]
+   ],
+   "visual": {
+    "type": "blocks",
+    "label": "YOUR SEASON IN 4 PHASES",
+    "items": [
+     {
+      "text": "BASE",
+      "style": "plain",
+      "sub": "ENGINE"
+     },
+     {
+      "text": "BUILD",
+      "style": "outline",
+      "sub": "RACE FITNESS"
+     },
+     {
+      "text": "PEAK",
+      "style": "fill",
+      "sub": "SHARPEN"
+     },
+     {
+      "text": "TAPER",
+      "style": "white",
+      "sub": "ARRIVE FRESH"
+     }
+    ],
+    "alt": "Four phases: Base builds the engine, Build adds race fitness, Peak sharpens, Taper arrives fresh"
+   },
+   "caption": "Train with a reason every week.\n\nPhase lengths aren't fixed. A race 8 weeks away and one 20 weeks away need very different plans, even for the same athlete.\n\nWhich phase are you in right now, and when's your race?\n\nWant a plan built on your own numbers? Comment PLAN and I'll DM you the link.",
+   "hashtags": [
+    "#hyrox",
+    "#hyroxsingapore",
+    "#hyroxtraining",
+    "#hybridathlete",
+    "#periodisation"
+   ]
+  },
+  {
+   "day": 6,
+   "date": "2026-12-28",
+   "topic": "Burpee broad jumps pacing",
+   "slides": [
+    [
+     "hook",
+     "BURPEE BROAD JUMPS: STOP JUMPING SO FAR.",
+     "Rhythm beats distance over 80 metres."
+    ],
+    [
+     "c",
+     "THE BIG-JUMP TRAP",
+     "Huge jumps feel fast for the first few reps. Then your legs fill up and every burpee slows to a crawl."
+    ],
+    [
+     "c",
+     "FIND YOUR RHYTHM",
+     "A comfortable jump you can repeat beats a max jump you can't. Same distance, same pace, rep after rep."
+    ],
+    [
+     "c",
+     "STEP OR JUMP UP?",
+     "Many athletes find stepping their feet in from the floor costs less than jumping them in. Try both in training and time it."
+    ],
+    [
+     "c",
+     "LAND READY",
+     "Land balanced with feet about hip-width and go straight into the next burpee. No pause, no extra stand-up."
+    ],
+    [
+     "c",
+     "BREATHE ON THE WAY UP",
+     "Exhale as you push off the floor. Holding your breath at the bottom is where a lot of athletes start to fade."
+    ],
+    [
+     "c",
+     "KNEES OR BACK HURTING?",
+     "Pain on landing isn't something to train through. Back off and get it checked by a doctor or physio."
+    ],
+    [
+     "cta",
+     "PACE EVERY STATION",
+     "OVRO puts pace and heart-rate targets on every session, and race-day game plans set out your pacing."
+    ]
+   ],
+   "visual": {
+    "type": "lines",
+    "label": "SPEED ACROSS 80M · EXAMPLE",
+    "invert": true,
+    "xlabels": [
+     "10M",
+     "20M",
+     "30M",
+     "40M",
+     "50M",
+     "60M",
+     "70M",
+     "80M"
+    ],
+    "series": [
+     {
+      "name": "BIG JUMPS",
+      "values": [
+       20,
+       22,
+       25,
+       28,
+       32,
+       35,
+       38,
+       40
+      ],
+      "color": "white",
+      "style": "dashed"
+     },
+     {
+      "name": "STEADY",
+      "values": [
+       26,
+       26,
+       27,
+       27,
+       27,
+       28,
+       28,
+       28
+      ],
+      "color": "mint"
+     }
+    ],
+    "alt": "Example: big jumps start fast then slow down; a steady rhythm holds its pace across 80 metres"
+   },
+   "caption": "Smooth is fast on the burpee broad jumps.\n\nPractise on the surface you'll race on if you can. Jumps feel different on gym rubber than on turf.\n\nDo you step or jump your feet in?\n\nWant a plan built on your own numbers? Comment PLAN and I'll DM you the link.",
+   "hashtags": [
+    "#hyrox",
+    "#hyroxsingapore",
+    "#hyroxtraining",
+    "#hybridathlete",
+    "#burpeebroadjumps"
+   ]
+  },
+  {
+   "day": 7,
+   "date": "2026-12-29",
+   "topic": "Grip strength",
+   "slides": [
+    [
+     "hook",
+     "YOUR GRIP QUITS BEFORE YOUR LEGS DO.",
+     "Sled pull and farmers carry both run on your hands."
+    ],
+    [
+     "c",
+     "WHERE GRIP GOES",
+     "Sled pull, farmers carry and the SkiErg handles all load your forearms. Lose your grip and you stop, even on fresh legs."
+    ],
+    [
+     "c",
+     "CARRY HEAVY, OFTEN",
+     "Farmers carries for time or distance, once or twice a week. Simple, hard and very close to the race."
+    ],
+    [
+     "c",
+     "HANG AROUND",
+     "Dead hangs from a bar build grip endurance. Add time gradually and stop before your shoulders complain."
+    ],
+    [
+     "c",
+     "PULL A ROPE",
+     "Sled pulls or rope pulls train the hand-over-hand pattern. Practise piling the rope behind you, not tangled at your feet."
+    ],
+    [
+     "c",
+     "RELAX BETWEEN",
+     "Shake your hands out on the runs between stations. A death grip on everything burns your forearms faster."
+    ],
+    [
+     "c",
+     "LITTLE AND OFTEN",
+     "Add short grip finishers to your strength days instead of separate sessions. Small doses add up across a block."
+    ],
+    [
+     "cta",
+     "STRENGTH, CALCULATED",
+     "Test your 5RM and OVRO calculates the loads you should train with, so your strength days fit you."
+    ]
+   ],
+   "visual": {
+    "type": "list",
+    "label": "GRIP: 4 FIXES",
+    "highlight": 0,
+    "rows": [
+     [
+      "1",
+      "FARMERS CARRIES"
+     ],
+     [
+      "2",
+      "DEAD HANGS"
+     ],
+     [
+      "3",
+      "ROPE PULLS"
+     ],
+     [
+      "4",
+      "SHAKE OUT ON THE RUNS"
+     ]
+    ],
+    "alt": "Four grip fixes: farmers carries, dead hangs, rope pulls, shake out on the runs"
+   },
+   "caption": "Strong legs don't help if your hands let go.\n\nSweaty hands slip. Wipe your palms before the sled pull and farmers carry, especially in Singapore humidity.\n\nWhich station does your grip give out on first?\n\nWant a plan built on your own numbers? Comment PLAN and I'll DM you the link.",
+   "hashtags": [
+    "#hyrox",
+    "#hyroxsingapore",
+    "#hyroxtraining",
+    "#hybridathlete",
+    "#gripstrength"
+   ]
+  }
+ ]
+}
