@@ -39,4 +39,4 @@
 
 ## Unused feature angles to cover next
 - Marathon plans (same adaptive engine), not featured since 2026-12-16
-- Doubles tactics in race-day game plans, revisit after 2026-02-10
+- Doubles tactics in race-day game plans, revisit after 2027-02-10
