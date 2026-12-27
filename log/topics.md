@@ -28,8 +28,15 @@
 - Burpee broad jump pacing: "Burpee broad jumps: stop jumping so far."
 - Grip strength / 5RM loads: "Your grip quits before your legs do."
 
+## Week starting 2026-12-30
+- SkiErg technique / pace & HR targets: "The SkiErg is not an arm workout."
+- Race-week eating / nutrition photo diary: "Race week is not the time to try new food."
+- Engagement challenge (New Year), 60s squat challenge baseline, score cards + leaderboard: "New year. 60 seconds. How many squats?"
+- Singles pacing across all 8 runs / race-day game plans: "Race the last run, not the first."
+- Sandbag lunges / 5RM loads: "Sandbag lunges: the station that eats your legs."
+- Feature, on-device rep counter (squat + push press): "Stop counting reps in your head."
+- New-year goal setting, race date first: "A 2027 goal without a race date is a wish."
+
 ## Unused feature angles to cover next
-- 60s squat challenge retest (score cards, leaderboard)
-- Race-day pacing for singles (avoid repeating the "first 2km" angle from 2026-12-09)
-- On-device rep counter for squats
-- Nutrition photo diary beyond fuelling (e.g. race-week eating, no weight-loss angle)
+- Marathon plans (same adaptive engine), not featured since 2026-12-16
+- Doubles tactics in race-day game plans, revisit after 2026-02-10
