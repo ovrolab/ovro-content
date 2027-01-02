@@ -37,6 +37,9 @@
 - Feature, on-device rep counter (squat + push press): "Stop counting reps in your head."
 - New-year goal setting, race date first: "A 2027 goal without a race date is a wish."
 
+## Week starting 2027-01-06 (manual, one post)
+- 10-slide deep dive, 5 levers in order (engine, strength, strength endurance, efficiency, pacing): "5 things that decide your Hyrox time."
+
 ## Unused feature angles to cover next
 - Marathon plans (same adaptive engine), not featured since 2026-12-16
 - Doubles tactics in race-day game plans, revisit after 2027-02-10

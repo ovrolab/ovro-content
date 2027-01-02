@@ -20,11 +20,13 @@ Copy the shape of `weeks/2026-12-09/content.json`.
 - Read `brand/features.md` first. Every claim about OVRO must be on that list. Never claim anything in its "NOT features" line.
 - Read `log/topics.md`. No repeated hook or angle from the last 8 weeks. Use "Unused feature angles" first.
 - Mix for the week: 5 training-education posts (Hyrox / hybrid / running) that end with a feature-accurate CTA, 1 feature post, 1 engagement post (challenge, poll-style question, myth vs fact).
-- Each post = exactly 8 slides: `hook`, 6 × `c`, `cta`.
+- Each post = 8 slides (`hook`, 6 × `c`, `cta`). Once or twice a week make a 10-slide deep dive instead (`hook`, 8 × `c`, `cta`) that breaks one big idea into numbered parts. See `weeks/2027-01-06/content.json` for the reference.
+- Infographic style (owner's preferred look since 2027-01): a slide may be `[kind, headline, body, {"kicker": "01 · ENGINE", "visual": {...}}]`. `kicker` shows as a small tag above the headline (on the hook it replaces "TRAIN SMART"); the hook also takes `"save": "Save this for your next block"`. Give at least 4 content slides per post a `visual` that teaches the point (numbers, a comparison, a curve, a grid), not decoration. Content slides with a visual: headline ≤ 30 characters, body ≤ 120.
+- Voice: it must sound like Hozy typed it himself. Short, plain sentences. No AI phrasing ("unlock", "elevate", "game-changer", "here's the thing", "let's dive in"), no em dashes, no hype.
   - hook headline ≤ 50 characters, sub ≤ 60. Content headline ≤ 30 characters, body ≤ 170. CTA body ≤ 130.
   - Plain, direct, coach voice. No emoji on slides. No invented statistics or research claims; say "many athletes" not "73% of athletes". Mark any example chart "· EXAMPLE".
   - Health safety: no medical advice, no weight-loss or body-shaming angles, refer to a doctor for pain or medical issues.
-- `visual` (cover chart) types: `bars`, `lines` (use `"invert": true` when lower values = better, e.g. pace/time), `list`, `blocks`, or `svg` (raw SVG elements inside an 888×320 card; keep text ≥ 14px, inside x 32–856, y 70–305). Label ≤ 34 characters.
+- `visual` types (cover and content slides): `bars`, `hbars` (rows of two stacked segments + legend), `curve` (0–1 points with a dashed split and notes), `equation` (boxes joined by operators), `grid` (two rows of head/sub tiles), `lines` (use `"invert": true` when lower values = better, e.g. pace/time), `list`, `blocks`, or `svg` (raw SVG elements inside an 888×320 card; keep text ≥ 14px, inside x 32–856, y 70–305). Label ≤ 34 characters.
 - `caption`: hook line, blank line, one point the slides don't cover, blank line, an open question, blank line, `Want a plan built on your own numbers? Comment PLAN and I'll DM you the link.`
 - `hashtags`: exactly 5 (Instagram's limit). Always `#hyrox #hyroxsingapore #hyroxtraining #hybridathlete` + 1 topic tag.
 
